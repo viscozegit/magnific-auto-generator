@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Magnific Auto Generator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Magnific Auto Generator</h1>
+
+    <div class="section">
+      <label for="prompts">프롬프트 리스트 (한 줄에 하나씩)</label>
+      <textarea id="prompts" rows="10" placeholder="프롬프트를 입력하세요...&#10;예:&#10;a beautiful sunset over mountains&#10;futuristic city with neon lights&#10;cute cat playing with yarn"></textarea>
+    </div>
+
+    <div class="section">
+      <label>
+        <input type="checkbox" id="saveImages" checked>
+        이미지 자동 저장
+      </label>
+    </div>
+
+    <div class="section">
+      <label>
+        <input type="checkbox" id="enableRepeat">
+        프롬프트 반복 생성
+      </label>
+      <div class="repeat-input" style="margin-top: 8px;">
+        <label for="repeatCount">반복 횟수:</label>
+        <input type="number" id="repeatCount" value="1" min="1" max="10" style="width: 60px; margin-left: 8px;">
+      </div>
+    </div>
+
+    <div class="section">
+      <label for="delayMin">생성 사이 딜레이 (초)</label>
+      <div class="delay-inputs">
+        <input type="number" id="delayMin" value="30" min="10" max="300">
+        ~
+        <input type="number" id="delayMax" value="60" min="10" max="300">
+      </div>
+    </div>
+
+    <div class="section">
+      <label for="timeout">타임아웃 (분)</label>
+      <input type="number" id="timeout" value="5" min="1" max="30">
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" class="btn btn-start">시작</button>
+      <button id="stopBtn" class="btn btn-stop" disabled>정지</button>
+    </div>
+
+    <div class="status">
+      <div class="status-item">
+        <span class="label">상태:</span>
+        <span id="statusText">대기 중</span>
+      </div>
+      <div class="status-item">
+        <span class="label">진행:</span>
+        <span id="progressText">0 / 0</span>
+      </div>
+      <div class="status-item">
+        <span class="label">성공:</span>
+        <span id="successText">0</span>
+      </div>
+      <div class="status-item">
+        <span class="label">실패:</span>
+        <span id="failText">0</span>
+      </div>
+    </div>
+
+    <div class="progress-section">
+      <h3>생성 진행률</h3>
+      <div class="progress-bar-container">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+      <div class="progress-text">
+        <span id="progressTimeText">대기 중</span>
+      </div>
+    </div>
+
+    <div class="log-section">
+      <h3>로그</h3>
+      <div id="logContainer"></div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
