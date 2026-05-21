@@ -1,12 +1,12 @@
 # CSS Selector 찾기 가이드
 
-이 확장 프로그램이 Freepik UI와 상호작용하려면 정확한 CSS selector가 필요합니다.
+이 확장 프로그램이 Magnific UI와 상호작용하려면 정확한 CSS selector가 필요합니다.
 
 ## 단계별 가이드
 
 ### 1. 개발자 도구 열기
 
-1. Freepik Image Generator 페이지 열기
+1. Magnific Image Generator 페이지 열기
 2. F12 키 누르기 (또는 우클릭 → 검사)
 3. "Elements" 탭 선택
 
@@ -184,12 +184,12 @@ selector를 찾기 어려운 경우:
 
 1. 페이지 새로고침 후 다시 시도
 2. 브라우저 캐시 삭제
-3. Freepik UI가 업데이트되었는지 확인
+3. Magnific UI가 업데이트되었는지 확인
 4. 개발자 도구에서 `$$('textarea')` 실행하여 모든 textarea 확인
 
 ## 예시 스크린샷 활용
 
-Freepik UI 스크린샷이 있다면:
+Magnific UI 스크린샷이 있다면:
 
 1. 스크린샷에서 각 요소의 위치 파악
 2. 실제 페이지에서 해당 위치의 요소 찾기

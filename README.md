@@ -1,6 +1,6 @@
-# Freepik Auto Generator
+# Magnific Auto Generator
 
-Freepik Image Generator에서 프롬프트 리스트를 자동으로 처리하는 크롬 확장 프로그램입니다.
+Magnific Image Generator에서 프롬프트 리스트를 자동으로 처리하는 크롬 확장 프로그램입니다.
 
 ## 기능
 
@@ -36,9 +36,9 @@ Freepik Image Generator에서 프롬프트 리스트를 자동으로 처리하�
 
 ### 1. CSS Selector 업데이트 (중요!)
 
-첫 사용 전에 **반드시** Freepik UI의 실제 selector를 확인하고 업데이트해야 합니다.
+첫 사용 전에 **반드시** Magnific UI의 실제 selector를 확인하고 업데이트해야 합니다.
 
-1. Freepik Image Generator 페이지 열기
+1. Magnific Image Generator 페이지 열기
 2. F12 (개발자 도구) 열기
 3. 다음 요소들의 실제 selector 찾기:
    - 프롬프트 입력 textarea
@@ -65,8 +65,8 @@ const SELECTORS = {
 
 ### 2. 프롬프트 준비
 
-1. Freepik Image Generator 페이지 열기
-2. Freepik에 로그인 (확장 프로그램은 로그인하지 않음)
+1. Magnific Image Generator 페이지 열기
+2. Magnific에 로그인 (확장 프로그램은 로그인하지 않음)
 3. 확장 프로그램 아이콘 클릭
 4. 프롬프트 리스트 입력 (한 줄에 하나씩)
 
@@ -99,7 +99,7 @@ abstract geometric patterns
 - 하루에 너무 많은 이미지를 생성하지 마세요
 
 ### 브라우저 상태
-- 확장 프로그램 실행 중에는 Freepik 탭을 닫지 마세요
+- 확장 프로그램 실행 중에는 Magnific 탭을 닫지 마세요
 - 컴퓨터가 절전 모드로 들어가지 않도록 설정하세요
 - 브라우저를 최소화해도 작동합니다
 
@@ -158,7 +158,7 @@ Magnific_ImageGenerator/
 파일 수정 후:
 1. `chrome://extensions/` 열기
 2. 확장 프로그램 옆의 새로고침 버튼 클릭
-3. Freepik 페이지 새로고침
+3. Magnific 페이지 새로고침
 
 ## 라이선스
 
